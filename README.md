@@ -1,4 +1,4 @@
-Markdown# Telegram Greeting Bot 👋
+Telegram Greeting Bot 👋
 
 A super simple, zero-config Telegram bot that automatically welcomes new members in your group — right in the chat.
 
